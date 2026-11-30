@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ead8d1">
+<title>Areeba ke naam — Khat</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 15px;background:radial-gradient(ellipse at top,#f8ece8,#e8d4ce 65%,#d9c2bb);color:#604b49;font-family:Georgia,"Times New Roman",serif}
+.wrap{width:min(100%,760px);margin:auto}
+.top{text-align:center;color:#9b7776;font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;margin:8px 0 20px}
+.paper{position:relative;padding:clamp(24px,6vw,54px);background:#fffaf1;border:1px solid #d9bdb2;box-shadow:0 22px 65px #795d542b,inset 0 0 45px #d9b9a51c}
+.paper:before{content:"";position:absolute;inset:10px;border:1px solid #ead8ce;pointer-events:none}
+.cover{min-height:480px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.seal{width:80px;height:80px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#e4b7b4,#b77e83);color:#fff1eb;font-size:34px;box-shadow:0 8px 24px #a8757338;margin-bottom:27px}
+h1{font-size:clamp(34px,8vw,48px);font-weight:400;margin:0 0 14px;color:#77585a}
+.sub{font-style:italic;color:#a17f7b;line-height:1.8;margin:0}
+button{margin-top:30px;border:1px solid #bd9290;background:#b98588;color:#fffaf4;padding:13px 28px;letter-spacing:2px;font:11px Arial,sans-serif;text-transform:uppercase;cursor:pointer}
+button:hover{background:#a67478}
+.letter{display:none;animation:appear .8s ease both}
+.letter.open{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.para{font-size:16px;line-height:2.05;white-space:normal;margin:0 0 24px;color:#604b49}
+@media(max-width:480px){body{padding:16px 10px}.paper{padding:28px 22px}.para{font-size:15px;line-height:1.95}.cover{min-height:420px}}
+@media(prefers-reduced-motion:reduce){.letter{animation:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">Ek khat</div>
+  <section class="paper cover" id="cover">
+    <div class="seal" aria-hidden="true">♡</div>
+    <h1>Areeba ke naam...</h1>
+    <button onclick="openLetter()">Khat kholain</button>
+  </section>
+  <article class="paper letter" id="letter">
+    <p class="para">Ap nain no b un save kr diya apko space chaiya to ap space ly lein but asy chor kr to maat jain main nain apko allah say both manga ha 3 years ho gay her namaz main duwao main sadjo main 3 ramzan main atikaf betha lailatul qadar ki raat main her ek ibadat main makfirat say pehly apko manga</p>
+    <p class="para">Main nai janta apko apny baba ki waja say mardo say nafrat q ha or ma he main ap per koi haq jeta raha hu allah nain mujy faida pounchny walo main rakha ha uthany walo main nahi</p>
+    <p class="para">Main both rota aksar duwao main meri awaz b mera sath chor deti ha in duwa foryou or raat ko main itna roya 1 ganta 15 min's sadjy main rota raha to mery galy say or naak say khoon any laga</p>
+    <p class="para">Ap b kahein gi main itna possessive q hu q ky jo mujy dil say acha jany waly 2-3 log thy wo chaly gay mery dada mery nana ky bhai or mery mamu wo fooj main chaly gay</p>
+    <p class="para">To mujy na to kisi ky liya option rehna pasand ha or kisi ko option ki tarha treat karna. To ap say ab hasher ky medaan main he mulaqat hogi</p>
+    <p class="para">Aj ky is dor-e-hayat main kisi ko mangny waly ko log hawisi samajty hain but remember that hawis kabi is tarha ni mangi jati jasy main nain apko manga duwao main</p>
+    <p class="para">Or kabi meri zarurat pary to baghir kuch souchy samjhy bas himat kar ky mujy ek dot b send kr dijiya ga "apno say pehly any wali Ambulance or main us ambulance say b pehly main ye meri help na pounchy to kafir keh dijiye ga"</p>
+    <p class="para">Apki ek profile pic lagi thi jo main nain yaad ky liya apny pas rakhi v ha agar ap liazat dein to or agar na dein to apki privacy main del kr. du ga sorry mujy apko pehly batana chaiya tha</p>
+    <p class="para">And agar insab main ek b baat juth ho to muiy moot a jay main nain apke allah say manga ha apsy he apko mangny wali na mery ander himat thi or na main apko pershan karna chahta tha Allah hafiz ap jaha rehin kush rehin abad rahein apki kushi muiy her kushi say pehly ha</p>
+    <button onclick="closeLetter()">Khat band karein</button>
+  </article>
+</main>
+<script>
+function openLetter(){document.getElementById('cover').style.display='none';document.getElementById('letter').classList.add('open');window.scrollTo({top:0,behavior:'smooth'});}
+function closeLetter(){document.getElementById('letter').classList.remove('open');document.getElementById('cover').style.display='flex';window.scrollTo({top:0,behavior:'smooth'});}
+</script>
+</body>
+</html>
